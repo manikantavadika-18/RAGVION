@@ -5,7 +5,4 @@ chromadb
 gunicorn
 pypdf
 python-docx
-PyMuPDF
-pytesseract
-Pillow
 numpy
