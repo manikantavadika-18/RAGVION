@@ -1,4 +1,4 @@
-# NovaRAG — GenAI Knowledge Assistant
+# Ragvion — GenAI Knowledge Assistant
 
 A beginner-friendly end-to-end Generative AI mini project integrating:
 
